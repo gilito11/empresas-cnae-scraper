@@ -1,0 +1,40 @@
+# Datos de empresas (no subir - datos comerciales)
+output/*.csv
+output/*.xlsx
+output/*.json
+
+# Guías específicas de cliente
+output/GUIA_COMERCIAL.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+
+# Temp
+*.tmp
+~$*
+tmpclaude-*
